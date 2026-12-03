@@ -1,8 +1,8 @@
 ---
 title: Signed Packages
 description: Requirements for NuGet package signing.
-author: rido-min
-ms.author: rmpablos
+author: madskristensen
+ms.author: madsk
 ms.date: 05/18/2018
 ms.topic: reference
 ms.reviewer: ananguar
