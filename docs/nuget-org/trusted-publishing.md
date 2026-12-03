@@ -1,8 +1,8 @@
 ---
 title: Trusted Publishing
 description: Trusted Publishing on nuget.org
-author: etvorun
-ms.author: evgenyt, lparezanin
+author: madskristensen
+ms.author: madsk
 ms.date: 07/01/2025, 7/29/2026
 ms.topic: best-practice
 ---
