@@ -2,7 +2,7 @@
 title: NuGet 7.11 Release Notes
 description: Release notes for NuGet 7.11 including new features, bug fixes, and DCRs.
 author: nkolev92
-ms.date: 10/16/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
 ai-usage: ai-generated
 ---
@@ -14,10 +14,25 @@ NuGet distribution vehicles:
 | NuGet version | Available in Visual Studio version | Available in .NET SDK(s) |
 |:---|:---|:---|
 | [**7.11.0**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.11.0](https://visualstudio.microsoft.com/downloads/) | N/A |
+| **7.11.1** | [Visual Studio 2026 version 18.11 LTSC](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 > [!NOTE]
 > Visual Studio-only release.
 > NuGet SDK packages are published quarterly with .NET.
+
+## Summary: What's new in 7.11.1
+
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin. [NuGet/Home#TODO]
+  Updating to the patched NuGet or .NET SDK versions listed resolves the issue.
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's new in 7.11.0
 

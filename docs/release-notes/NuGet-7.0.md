@@ -3,8 +3,9 @@ title: NuGet 7.0 Release Notes
 description: Release notes for NuGet 7.0 including new features, bug fixes, and DCRs.
 author: donnie-msft
 ms.author: eagoodso
-ms.date: 4/14/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
+ai-usage: ai-generated
 ---
 
 # NuGet 7.0 Release Notes
@@ -17,8 +18,25 @@ NuGet distribution vehicles:
 | [**7.0.1**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.1.0](https://visualstudio.microsoft.com/downloads/) | |
 | [**7.0.2**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.1.1](https://visualstudio.microsoft.com/downloads/) | [10.0.102](https://dotnet.microsoft.com/download/dotnet/10.0)<sup>1</sup> |
 | [**7.0.3**](https://nuget.org/downloads) | N/A | [10.0.106](https://dotnet.microsoft.com/download/dotnet/10.0)<sup>1</sup> |
+| [**7.0.4**](https://nuget.org/downloads) | N/A | [10.0.1xx](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 <sup>1</sup> Installed with Visual Studio 2026 with any .NET workload
+
+## Summary: What's new in 7.0.4
+
+* Fix a Package Source Mapping vulnerability. [NuGet/Home#TODO]
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin. [NuGet/Home#TODO]
+  Updating to the patched NuGet or .NET SDK versions listed resolves the issue.
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-7p37-p796-qhh2](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-7p37-p796-qhh2) | [CVE-2026-136567](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136567) | NuGet Client Remote Code Execution Vulnerability |
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 7.0.3
 
