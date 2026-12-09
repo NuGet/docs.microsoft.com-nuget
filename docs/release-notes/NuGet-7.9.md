@@ -2,8 +2,9 @@
 title: NuGet 7.9 Release Notes
 description: Release notes for NuGet 7.9 including new features, bug fixes, and DCRs.
 author: donnie-msft
-ms.date: 7/31/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
+ai-usage: ai-generated
 ---
 
 # NuGet 7.9 Release Notes
@@ -13,8 +14,24 @@ NuGet distribution vehicles:
 | NuGet version | Available in Visual Studio version | Available in .NET SDK(s) |
 |:---|:---|:---|
 | [**7.9.0**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.9.0](https://visualstudio.microsoft.com/downloads/) | [10.0.400](https://dotnet.microsoft.com/download/dotnet/10.0)<sup>1</sup> |
+| [**7.9.1**](https://nuget.org/downloads) | N/A | [10.0.405](https://dotnet.microsoft.com/download/dotnet/10.0) |
 
 <sup>1</sup> Installed with Visual Studio 2026 with any .NET workload
+
+## Summary: What's new in 7.9.1
+
+* Culture-sensitive comparison of package source mapping patterns can bypass configured package source mappings, which can allow a package to be restored from an unintended source - [#15172](https://github.com/NuGet/Home/issues/15172)
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-7p37-p796-qhh2](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-7p37-p796-qhh2) | [CVE-2026-136567](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136567) | NuGet Client Remote Code Execution Vulnerability |
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 7.9.0
 

@@ -11,6 +11,8 @@ ms.topic: release-notes
 
 [Known Issues](../release-notes/Known-Issues.md)
 
+[NuGet 8.1](../release-notes/NuGet-8.1.md)
+
 [NuGet 8.0](../release-notes/NuGet-8.0.md)
 
 [NuGet 7.11](../release-notes/NuGet-7.11.md)

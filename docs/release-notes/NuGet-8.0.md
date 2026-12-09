@@ -3,7 +3,7 @@ title: NuGet 8.0 Release Notes
 description: Release notes for NuGet 8.0 including new features, bug fixes, and DCRs.
 author: jebriede
 ai-usage: ai-generated
-ms.date: 11/06/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
 ---
 
@@ -14,8 +14,22 @@ NuGet distribution vehicles:
 | NuGet version | Available in Visual Studio version | Available in .NET SDK(s) |
 |:---|:---|:---|
 | [**8.0.0**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.12.0](https://visualstudio.microsoft.com/downloads/) | [11.0.100](https://dotnet.microsoft.com/download/dotnet/11.0)<sup>1</sup> |
+| [**8.0.1**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.12.2](https://visualstudio.microsoft.com/downloads/) | [11.0.101](https://dotnet.microsoft.com/download/dotnet/11.0) |
 
 <sup>1</sup> Installed with Visual Studio 2026 with any .NET workload
+
+## Summary: What's new in 8.0.1
+
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 8.0.0
 

@@ -3,8 +3,9 @@ title: NuGet 5.11 Release Notes
 description: Release notes for NuGet 5.11 including new features, bug fixes, and DCRs.
 author: erdembayar
 ms.author: eryondon
-ms.date: 4/14/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
+ai-usage: ai-generated
 ---
 
 # NuGet 5.11 Release Notes
@@ -19,11 +20,25 @@ NuGet distribution vehicles:
 | [**5.11.5**](https://nuget.org/downloads) | N/A | N/A |
 | [**5.11.6**](https://nuget.org/downloads) | N/A | N/A |
 | [**5.11.7**](https://nuget.org/downloads) | [Visual Studio 2019 version 16.11.55](https://visualstudio.microsoft.com/downloads/) | N/A |
+| [**5.11.8**](https://nuget.org/downloads) | [Visual Studio 2019 version 16.11.64](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 <sup>1</sup> Installed with Visual Studio 2019 with .NET Core workload
   
 > [!NOTE]
 > Visual Studio 16.11, MSBuild 16.11, and .NET 5.0.400+ requires NuGet.exe 5.11 or later.
+
+## Summary: What's new in 5.11.8
+
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 5.11.7
 
