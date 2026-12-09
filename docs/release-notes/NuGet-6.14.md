@@ -15,7 +15,7 @@ NuGet distribution vehicles:
 |:---|:---|:---|
 | [**6.14.0**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.0](https://visualstudio.microsoft.com/downloads/) | [9.0.300](https://dotnet.microsoft.com/download/dotnet/9.0)<sup>1</sup> |
 | [**6.14.3**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.30](https://visualstudio.microsoft.com/downloads/) | [9.0.313](https://dotnet.microsoft.com/download/dotnet/9.0)<sup>1</sup> |
-| [**6.14.4**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14](https://visualstudio.microsoft.com/downloads/) | N/A |
+| [**6.14.4**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.46](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 <sup>1</sup> Installed with Visual Studio 2022 with any .NET workload
 

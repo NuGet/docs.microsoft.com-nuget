@@ -20,7 +20,7 @@ NuGet distribution vehicles:
 | [**5.11.5**](https://nuget.org/downloads) | N/A | N/A |
 | [**5.11.6**](https://nuget.org/downloads) | N/A | N/A |
 | [**5.11.7**](https://nuget.org/downloads) | [Visual Studio 2019 version 16.11.55](https://visualstudio.microsoft.com/downloads/) | N/A |
-| [**5.11.8**](https://nuget.org/downloads) | [Visual Studio 2019 version 16.11](https://visualstudio.microsoft.com/downloads/) | N/A |
+| [**5.11.8**](https://nuget.org/downloads) | [Visual Studio 2019 version 16.11.64](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 <sup>1</sup> Installed with Visual Studio 2019 with .NET Core workload
   
