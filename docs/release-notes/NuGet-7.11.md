@@ -14,7 +14,7 @@ NuGet distribution vehicles:
 | NuGet version | Available in Visual Studio version | Available in .NET SDK(s) |
 |:---|:---|:---|
 | [**7.11.0**](https://nuget.org/downloads) | [Visual Studio 2026 version 18.11.0](https://visualstudio.microsoft.com/downloads/) | N/A |
-| **7.11.1** | [Visual Studio 2026 version 18.11 LTSC](https://visualstudio.microsoft.com/downloads/) | N/A |
+| **7.11.1** | [Visual Studio 2026 version 18.11.5](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 > [!NOTE]
 > Visual Studio-only release.

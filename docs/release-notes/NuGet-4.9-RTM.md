@@ -21,7 +21,7 @@ NuGet distribution vehicles:
 | [**4.9.5**](https://nuget.org/downloads) |n/a| n/a [.NET Core 2.1 is out of support as of August 21, 2021](https://dotnet.microsoft.com/platform/support/policy/dotnet-core)
 | [**4.9.6**](https://nuget.org/downloads) |n/a| n/a [.NET Core 2.1 is out of support as of August 21, 2021](https://dotnet.microsoft.com/platform/support/policy/dotnet-core)
 | [**4.9.7**](https://nuget.org/downloads) |[Visual Studio 2017 version 15.9.79](https://visualstudio.microsoft.com/downloads/) | N/A |
-| [**4.9.8**](https://nuget.org/downloads) | [Visual Studio 2017 version 15.9](https://visualstudio.microsoft.com/downloads/) | N/A |
+| [**4.9.8**](https://nuget.org/downloads) | [Visual Studio 2017 version 15.9.86](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 ## Summary: What's new in 4.9.8
 
