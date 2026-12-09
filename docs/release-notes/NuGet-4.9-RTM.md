@@ -3,8 +3,9 @@ title: NuGet 4.9 RTM Release Notes
 description: Release notes for NuGet 4.9 including known issues, bug fixes, new features, and DCRs.
 author: JonDouglas
 ms.author: jodou
-ms.date: 4/14/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
+ai-usage: ai-generated
 ---
 
 # NuGet 4.9 Release Notes
@@ -20,6 +21,20 @@ NuGet distribution vehicles:
 | [**4.9.5**](https://nuget.org/downloads) |n/a| n/a [.NET Core 2.1 is out of support as of August 21, 2021](https://dotnet.microsoft.com/platform/support/policy/dotnet-core)
 | [**4.9.6**](https://nuget.org/downloads) |n/a| n/a [.NET Core 2.1 is out of support as of August 21, 2021](https://dotnet.microsoft.com/platform/support/policy/dotnet-core)
 | [**4.9.7**](https://nuget.org/downloads) |[Visual Studio 2017 version 15.9.79](https://visualstudio.microsoft.com/downloads/) | N/A |
+| [**4.9.8**](https://nuget.org/downloads) | [Visual Studio 2017 version 15.9.86](https://visualstudio.microsoft.com/downloads/) | N/A |
+
+## Summary: What's new in 4.9.8
+
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 4.9.7
 

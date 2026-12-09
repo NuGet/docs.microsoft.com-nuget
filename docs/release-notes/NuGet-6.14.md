@@ -2,8 +2,9 @@
 title: NuGet 6.14 Release Notes
 description: Release notes for NuGet 6.14 including new features, bug fixes, and DCRs.
 author: zivkan
-ms.date: 4/14/2026
+ms.date: 12/08/2026
 ms.topic: release-notes
+ai-usage: ai-generated
 ---
 
 # NuGet 6.14 Release Notes
@@ -14,8 +15,24 @@ NuGet distribution vehicles:
 |:---|:---|:---|
 | [**6.14.0**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.0](https://visualstudio.microsoft.com/downloads/) | [9.0.300](https://dotnet.microsoft.com/download/dotnet/9.0)<sup>1</sup> |
 | [**6.14.3**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.30](https://visualstudio.microsoft.com/downloads/) | [9.0.313](https://dotnet.microsoft.com/download/dotnet/9.0)<sup>1</sup> |
+| [**6.14.4**](https://nuget.org/downloads) | [Visual Studio 2022 version 17.14.46](https://visualstudio.microsoft.com/downloads/) | N/A |
 
 <sup>1</sup> Installed with Visual Studio 2022 with any .NET workload
+
+## Summary: What's new in 6.14.4
+
+* Culture-sensitive comparison of package source mapping patterns can bypass configured package source mappings, which can allow a package to be restored from an unintended source - [#15172](https://github.com/NuGet/Home/issues/15172)
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
+
+### Security advisory notices
+
+| Advisory | CVE | Description |
+|:---|:---|:---|
+| [GHSA-7p37-p796-qhh2](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-7p37-p796-qhh2) | [CVE-2026-136567](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136567) | NuGet Client Remote Code Execution Vulnerability |
+| [GHSA-hq73-g22q-j6rf](https://github.com/NuGet/NuGet.Client/security/advisories/GHSA-hq73-g22q-j6rf) | N/A | NuGet Client Information Disclosure Vulnerability |
 
 ## Summary: What's New in 6.14.3
 
