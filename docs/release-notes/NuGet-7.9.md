@@ -20,9 +20,8 @@ NuGet distribution vehicles:
 
 ## Summary: What's new in 7.9.1
 
-* Fix a Package Source Mapping vulnerability. - [#15172](https://github.com/NuGet/Home/issues/15172)
-* NuGet could send an authenticated package source's credentials to a different HTTPS origin. - [#15171](https://github.com/NuGet/Home/issues/15171)
-  Updating to the patched NuGet or .NET SDK versions listed resolves the issue.
+* Culture-sensitive comparison of package source mapping patterns can bypass configured package source mappings, which can allow a package to be restored from an unintended source - [#15172](https://github.com/NuGet/Home/issues/15172)
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
 
 	> [!NOTE]
 	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.

@@ -29,8 +29,7 @@ NuGet distribution vehicles:
 
 ## Summary: What's new in 5.11.8
 
-* NuGet could send an authenticated package source's credentials to a different HTTPS origin. - [#15171](https://github.com/NuGet/Home/issues/15171)
-  Updating to the patched NuGet or .NET SDK versions listed resolves the issue.
+* NuGet could send an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
 
 	> [!NOTE]
 	> This is a breaking change if your package source requires requests to a different origin to be authenticated using the source's credentials.
