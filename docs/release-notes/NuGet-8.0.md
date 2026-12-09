@@ -25,14 +25,13 @@ NuGet distribution vehicles:
 
 * Record filtered analyzer assets in `project.assets.json` with opt-in `RestoreEnableAnalyzerAssets` for .NET 11+ projects - [#6279](https://github.com/NuGet/Home/issues/6279)
 
-### Cooldown
-
-* Add the `minPublishAgeHours` package-source attribute and `minPublishAgeExceptions` section in `nuget.config`, with corresponding `NuGet.Configuration` APIs - [NuGet/Home#15026](https://github.com/NuGet/Home/issues/15026).
-* Configure package-source minimum publish ages and package exceptions in Visual Studio settings - [NuGet/Home#15032](https://github.com/NuGet/Home/issues/15032).
-* Configure minimum publish ages with `--min-publish-age-hours` in `dotnet nuget add source` and `dotnet nuget update source` - [NuGet/Home#15031](https://github.com/NuGet/Home/issues/15031).
-* Respect configured minimum publish ages when `dotnet package add` selects the latest package version - [NuGet/Home#15028](https://github.com/NuGet/Home/issues/15028).
-* Respect configured minimum publish ages in `dotnet package update`, including updates for vulnerable packages - [NuGet/Home#15027](https://github.com/NuGet/Home/issues/15027).
-* Report NU1020 when minimum publish age restrictions apply to floating versions during restore - [NuGet/Home#15035](https://github.com/NuGet/Home/issues/15035).
+* Cooldown lets you delay the use of newly published package versions based on their minimum publish age:
+  * Add the `minPublishAgeHours` package-source attribute and `minPublishAgeExceptions` section in `nuget.config`, with corresponding `NuGet.Configuration` APIs - [NuGet/Home#15026](https://github.com/NuGet/Home/issues/15026).
+  * Configure package-source minimum publish ages and package exceptions in Visual Studio settings - [NuGet/Home#15032](https://github.com/NuGet/Home/issues/15032).
+  * Configure minimum publish ages with `--min-publish-age-hours` in `dotnet nuget add source` and `dotnet nuget update source` - [NuGet/Home#15031](https://github.com/NuGet/Home/issues/15031).
+  * Respect configured minimum publish ages when `dotnet package add` selects the latest package version - [NuGet/Home#15028](https://github.com/NuGet/Home/issues/15028).
+  * Respect configured minimum publish ages in `dotnet package update`, including updates for vulnerable packages - [NuGet/Home#15027](https://github.com/NuGet/Home/issues/15027).
+  * Report NU1020 when minimum publish age restrictions apply to floating versions during restore - [NuGet/Home#15035](https://github.com/NuGet/Home/issues/15035).
 
 ### Breaking changes
 
