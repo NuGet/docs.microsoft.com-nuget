@@ -19,10 +19,7 @@ NuGet distribution vehicles:
 
 ### Breaking changes
 
-* NuGet no longer sends an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
-
-	> [!NOTE]
-	> This breaks package sources that require the source's credentials for requests to a different origin.
+* NuGet no longer sends a package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
 
 ### Issues fixed in this release
 
