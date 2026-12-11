@@ -1,6 +1,6 @@
 ---
 title: NuGet 8.2 Release Notes
-description: Release notes for NuGet 8.2 in Visual Studio 2026 version 18.14.
+description: Release notes for NuGet 8.2 including new features, bug fixes, and DCRs.
 author: kartheekp-ms
 ms.date: 12/10/2026
 ms.topic: release-notes
