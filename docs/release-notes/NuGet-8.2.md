@@ -17,11 +17,20 @@ NuGet distribution vehicles:
 
 ## Summary: What's new in 8.2.0
 
+### Breaking changes
+
+* NuGet no longer sends an authenticated package source's credentials to a different HTTPS origin - [#15171](https://github.com/NuGet/Home/issues/15171)
+
+	> [!NOTE]
+	> This breaks package sources that require the source's credentials for requests to a different origin.
+
 ### Issues fixed in this release
 
 * MSBuild static graph restore now runs natively on ARM64 on Windows 11, version 24H2 or later, with .NET Framework 4.8.1 - [#15113](https://github.com/NuGet/Home/issues/15113)
 
 * NuGet rejects package IDs that end with a newline - [#15139](https://github.com/NuGet/Home/issues/15139)
+
+* Visual Studio again saves package-source credentials after you sign in and select **Remember**, replacing credentials from versions 18.11 and earlier - [#15156](https://github.com/NuGet/Home/issues/15156)
 
 * Fixed an intermittent issue where static graph restore could skip projects - [#15119](https://github.com/NuGet/Home/issues/15119)
 
@@ -47,3 +56,6 @@ Thank you to the community contributors who helped with this release.
   * [NuGet/NuGet.Client#7842](https://github.com/NuGet/NuGet.Client/pull/7842) Correct the HTTPS error message for the repository signatures resource
   * [NuGet/NuGet.Client#7843](https://github.com/NuGet/NuGet.Client/pull/7843) Include the underlying error when NuGet cannot read `NuGet.Config`
   * [NuGet/NuGet.Client#7815](https://github.com/NuGet/NuGet.Client/pull/7815) Report which V2 source returned an invalid search response
+
+* [zivkan](https://github.com/zivkan)
+  * [NuGet/NuGet.Client#7893](https://github.com/NuGet/NuGet.Client/pull/7893) Restore credential persistence in the Visual Studio package source prompt
