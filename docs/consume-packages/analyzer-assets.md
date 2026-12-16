@@ -230,21 +230,6 @@ To turn the feature off, set the property to `false`:
 
 - [Controlling dependency assets](package-references-in-project-files.md#controlling-dependency-assets)
 - [Analyzer NuGet formats](../guides/analyzers-conventions.md)
-- [pack and restore as MSBuild targets](../reference/msbuild-targets.md#restore-properties)
+- [NuGet pack and restore as MSBuild targets](../reference/msbuild-targets.md#restore-properties)
 - [NuGet 8.0 release notes](../release-notes/NuGet-8.0.md)
 - [Design specification: project.assets.json should indicate analyzer assets](https://github.com/NuGet/Home/blob/dev/accepted/2025/indicate-analyzer-assets.md)
-
-  continued
-- b
-
-```json
-{
-  "a": {
-    "b": 1
-  }
-}
-```
-
-| a | b |
-|---|---|
-end (x) [y] 'z' `w`

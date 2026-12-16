@@ -142,6 +142,11 @@ Note that because `build` is not included with `PrivateAssets`, targets and prop
 > [!NOTE]
 > When `developmentDependency` is set to `true` in a `.nuspec` file, this marks a package as a development-only dependency, which prevents the package from being included as a dependency in other packages. With PackageReference *(NuGet 4.8+)*, this flag also means that it will exclude compile-time assets from compilation. For more information, see [DevelopmentDependency support for PackageReference](https://github.com/NuGet/Home/wiki/DevelopmentDependency-support-for-PackageReference).
 
+> [!NOTE]
+> By default, the build applies a package's analyzers even when `IncludeAssets`, `ExcludeAssets`, or `PrivateAssets` exclude `analyzers`.
+> To make analyzers respect these settings, enable `RestoreEnableAnalyzerAssets` and build with the .NET 12 SDK or later.
+> For more information, see [Analyzer assets in project.assets.json](analyzer-assets.md).
+
 ## Targeting multiple frameworks
 
 SDK-style projects support multi-targeting by listing multiple values in the `TargetFrameworks` property. When a project targets multiple frameworks, NuGet restore produces a separate dependency graph for each framework, and `dotnet pack` creates a package with framework-specific assets for each target.
