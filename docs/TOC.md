@@ -377,6 +377,7 @@ ai-usage: ai-assisted
 ## Release notes
 ### [Known Issues](release-notes/Known-Issues.md)
 ### NuGet 8.x
+#### [NuGet 8.2](release-notes/NuGet-8.2.md)
 #### [NuGet 8.1](release-notes/NuGet-8.1.md)
 #### [NuGet 8.0](release-notes/NuGet-8.0.md)
 ### NuGet 7.x
