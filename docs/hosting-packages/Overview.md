@@ -25,6 +25,7 @@ There are also several other NuGet hosting products such as [Azure Artifacts](ht
 - [BaGet](https://github.com/loic-sharma/BaGet), an open-source implementation of NuGet V3 server built on ASP.NET Core
 - [BaGetter](https://github.com/bagetter/BaGetter), an open-source and community driven fork of BaGet
 - [Bytesafe](https://docs.bytesafe.dev/package-managers/nuget/) A fully managed package and supply chain security platform
+- [CloudRepo](https://www.cloudrepo.io/nuget), a fully managed private package repository
 - [Cloudsmith](https://cloudsmith.io/l/nuget-feed/), a fully managed package management SaaS
 - [Feedz.io](https://feedz.io) a fully managed package management SaaS
 - [Gitea](https://gitea.io), an open-source, self-hostable Git service supports NuGet as a [package registry](https://docs.gitea.io/en-us/usage/packages/nuget/)
