@@ -453,6 +453,7 @@ Additional restore settings may come from MSBuild properties in the project file
 | `RestoreRepositoryPath` | packages.config only. Specifies the packages directory to which the packages should be restored. `SolutionDirectory` will be used if not specified. |
 | `RestoreUseStaticGraphEvaluation` | An opt-in switch to use static graph MSBuild evaluation instead of the standard evaluation. Static graph evaluation is an experimental feature that's significantly faster for large repos and solutions. |
 | `RestoreUseLegacyDependencyResolver` | An opt-out to use the legacy dependency resolver. NuGet's dependency resolver implementation was rewritten in the [6.12 release](../../docs/release-notes/NuGet-6.12.md). This switch forces the previous algorithm to be used. |
+| `RestoreEnableAnalyzerAssets` | An opt-in switch that records analyzer assets in `project.assets.json` and applies `IncludeAssets`, `ExcludeAssets`, and `PrivateAssets` to them. Defaults to `false`. Requires NuGet 8.0 or later; the build uses the recorded assets starting with the .NET 12 SDK. For more information, see [Analyzer assets in project.assets.json](../consume-packages/analyzer-assets.md). |
 
 The `ExcludeRestorePackageImports` property is an internal property used by NuGet.
 It should not be modified or set in any MSBuild files.
