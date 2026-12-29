@@ -27,6 +27,7 @@ There are also several other NuGet hosting products such as [Azure Artifacts](ht
 - [Bytesafe](https://docs.bytesafe.dev/package-managers/nuget/) A fully managed package and supply chain security platform
 - [CloudRepo](https://www.cloudrepo.io/nuget), a fully managed private package repository
 - [Cloudsmith](https://cloudsmith.io/l/nuget-feed/), a fully managed package management SaaS
+- [Depot Packages](https://depot.dev/docs/packages/nuget), a fully managed package registry for private packages and cached upstream dependencies
 - [Feedz.io](https://feedz.io) a fully managed package management SaaS
 - [Gitea](https://gitea.io), an open-source, self-hostable Git service supports NuGet as a [package registry](https://docs.gitea.io/en-us/usage/packages/nuget/)
 - [GitHub package registry](https://help.github.com/articles/configuring-nuget-for-use-with-github-package-registry)
