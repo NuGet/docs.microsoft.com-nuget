@@ -70,7 +70,7 @@ Name            | Type             | Required | Notes
 commitId        | string           | yes      | A unique ID associated with the most recent commit
 commitTimeStamp | string           | yes      | A timestamp of the most recent commit
 count           | integer          | yes      | The number of pages in the index
-items           | array of objects | yes      | A array of objects, each object representing a page
+items           | array of objects | yes      | An array of objects, each object representing a page
 
 Each element in the `items` array is an object with some minimal details about each page. These page objects do not
 contain the catalog leaves (items). The order of the elements in this array is not defined. Pages can be ordered by the

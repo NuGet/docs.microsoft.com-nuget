@@ -40,7 +40,7 @@ NuGet 1.8 now supports the ability to create separate packages for localized res
 
 To install a package with localized resources, a developer explicitly selects the localized package from the repository. At present, the NuGet gallery does not give any kind of special treatment to satellite packages.
 
-![Package manager dialog with localized pacakges](./media/dlg-w-loc-packs.png)
+![Package manager dialog with localized packages](./media/dlg-w-loc-packs.png)
 
 Because the satellite package lists a dependency to its core package, both the satellite and core packages are pulled into the NuGet packages folder and installed.
 

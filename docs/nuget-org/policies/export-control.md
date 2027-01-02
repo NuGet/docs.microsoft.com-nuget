@@ -19,7 +19,7 @@ Subject to the notification requirements described in the EAR, encryption source
 
 As specified in the EAR (Part 742.15(b) & 734.3(b)(3)), the person or entity providing or uploading encryption source code must notify the U.S. Bureau of Industry and Security (BIS) and the ENC Encryption Request Coordinator via email of the Internet location (e.g., URL or Internet address) of the publicly available encryption source code classified under ECCN 5D002 or provide each of them a copy of the publicly available encryption source code. If you update or modify the encryption source code, you must also provide additional copies to each of them each time the cryptographic functionality of the encryption source code is updated or modified. In addition, if you posted the encryption source code on the Internet (e.g., via NuGet.org), you must notify BIS and the ENC Encryption Request Coordinator each time the Internet location is changed, but you are not required to notify them of updates or modifications made to the encryption source code at the previously notified location. In all instances, submit the notification or copy to crypt@bis.doc.gov and to enc@nsa.gov.
 
-## Commerical Software
+## Commercial Software
 
 Release of publicly available source code from export control jurisdiction through the notification process described above *does not apply* to commercial software incorporating or derived from such items.  You are solely responsible for compliance with Export Laws as applied to any commercial software incorporating or derived from source or object code hosted via NuGet.org.
 

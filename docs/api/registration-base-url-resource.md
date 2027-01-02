@@ -77,7 +77,7 @@ discovered by inspecting the registration index.
 
 ### Registration pages and leaves
 
-Although it's not strictly required for a server implementation to store registration leafs in seperate
+Although it's not strictly required for a server implementation to store registration leaves in separate
 registration page documents, it's a recommended practice to conserve client-side memory. Instead of inlining all
 registration leaves in the index or immediately storing leaves in page documents, it's recommended that the server
 implementation define some heuristic to choose between the two approaches based on the number of package versions
@@ -85,7 +85,7 @@ or cumulative size of package leaves.
 
 Storing all package versions (leaves) in the registration index saves on the number of HTTP requests necessary to fetch
 package metadata but means that a larger document must be downloaded and more client memory must be allocated. On the
-other hand, if the server implementation immediately stores registration leaves in seperate page documents, the client
+other hand, if the server implementation immediately stores registration leaves in separate page documents, the client
 must perform more HTTP requests to get the information it needs.
 
 The heuristic that nuget.org uses is as follows: if there are 128 or more versions of a package, break the leaves

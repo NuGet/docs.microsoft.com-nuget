@@ -173,7 +173,7 @@ NuGet distribution vehicles:
 
 * Codespaces:  necessary formatters not registered - [#10467](https://github.com/NuGet/Home/issues/10467)
 
-* Remove net45 as as a target framework from NuGet.Frameworks - [#10470](https://github.com/NuGet/Home/issues/10470)
+* Remove net45 as a target framework from NuGet.Frameworks - [#10470](https://github.com/NuGet/Home/issues/10470)
 
 * Implementation - Add new telemetries to track events related to PMC and Powershell usage. - [#10142](https://github.com/NuGet/Home/issues/10142)
 

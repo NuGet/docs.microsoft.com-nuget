@@ -62,7 +62,7 @@ POST api/v2/package/create-verification-key/{ID}/{VERSION}
 
 Name           | In     | Type   | Required | Notes
 -------------- | ------ | ------ | -------- | -----
-ID             | URL    | string | yes      | The package identidier for which the verify scope key is requested
+ID             | URL    | string | yes      | The package identifier for which the verify scope key is requested
 VERSION        | URL    | string | no       | The package version
 X-NuGet-ApiKey | Header | string | yes      | For example, `X-NuGet-ApiKey: {USER_API_KEY}`
 
