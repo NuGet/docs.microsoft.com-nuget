@@ -25,7 +25,7 @@ Setting the `GenerateLibraryLayout` property ensures that the project build outp
 
 From the project properties, go to the build tab and check the "Generate Library Layout" check box. This will modify the project file and set the `GenerateLibraryLayout` flag to true for your currently selected build configuration and platform.
 
-Alternately, edit the the project file to add `<GenerateLibraryLayout>true</GenerateLibraryLayout>` to the first unconditional property group. This would apply the property irrespective of the build configuration and platform.
+Alternately, edit the project file to add `<GenerateLibraryLayout>true</GenerateLibraryLayout>` to the first unconditional property group. This would apply the property irrespective of the build configuration and platform.
 
 ## Add toolbox/assets pane support for XAML controls
 

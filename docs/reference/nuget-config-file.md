@@ -507,7 +507,7 @@ A sub section of the [`packageSourceMapping`](#package-source-mapping-section) s
 
 | Key |
 | --- |
-| Name of a package source declared in the [`packageSources`](#packagesources) section. The key must exactly match the the key of the package source. |
+| Name of a package source declared in the [`packageSources`](#packagesources) section. The key must exactly match the key of the package source. |
 
 The `packageSource` sections under `packageSourceMapping` are uniquely identified by the `key`.
 
@@ -560,7 +560,7 @@ Note that you have to use Windows-style environment variables (starts and ends w
 
 If an environment variable is not found, NuGet uses the literal value from the configuration file. For example `%MY_UNDEFINED_VAR%/NuGetRepository` will be resolved as `path/to/current_working_dir/$MY_UNDEFINED_VAR/NuGetRepository`
 
-The table below show environnment variable syntax and path separator support for NuGet.Config files.
+The table below shows environment variable syntax and path separator support for NuGet.Config files.
 
 ### `NuGet.Config` environment variable support
 

@@ -35,7 +35,7 @@ All newly acquired PackageDownload packages will be installed in the global pack
 | Package assets selection | Assemblies from packages are automatically added to the project and can be used for compile and runtime | No assets from the package are included in the project. |
 | Dependencies | Automatically resolved, and flattened to a single version | Not considered at all |
 | pack | Included in the package specification | Not included in the package specification. |
-| Transitivity | PackageReference items are automatically propagated to dependant projects | PackageDownload items are ignored by dependant projects |
+| Transitivity | PackageReference items are automatically propagated to dependent projects | PackageDownload items are ignored by dependent projects |
 | Version | Version ranges such as `1.0.0` or `[1.0.0, )` are supported. Exactly 1 version is allowed. | Only exact versions are supported. More than 1 version can be downloaded. |
 | dotnet list package | All dependencies are included | PackageDownload packages are not shown by `dotnet list package`. |
 

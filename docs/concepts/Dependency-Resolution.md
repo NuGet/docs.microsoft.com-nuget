@@ -103,7 +103,7 @@ When different package versions are referred in different subgraphs in the graph
 
 ![Resolving cousin dependencies using the lower version that satisfies all constraints](media/cousin-dependencies-1.png)
 
-Note that the packages do not need to be on the same distance for the cousin dependencies rule to apply. In the diagram below, Package D 2.0.0 is chosen in the Package C subgraph and Package D 3.0.0 is chosen in the subgraph of Package A. In the Application subgraph, there is no direct dependency to Package D, so the the [lowest applicable version](#lowest-applicable-version) rule is applied and version 3.0.0 is chosen.
+Note that the packages do not need to be on the same distance for the cousin dependencies rule to apply. In the diagram below, Package D 2.0.0 is chosen in the Package C subgraph and Package D 3.0.0 is chosen in the subgraph of Package A. In the Application subgraph, there is no direct dependency to Package D, so the [lowest applicable version](#lowest-applicable-version) rule is applied and version 3.0.0 is chosen.
 
 ![Resolving cousin dependencies using the lower version that satisfies all constraints at different distances](media/cousin-dependencies-2.png)
 

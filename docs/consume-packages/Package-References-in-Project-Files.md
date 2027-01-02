@@ -455,7 +455,7 @@ The NuGet dependency resolver follows the [four rules as described in the depend
 
 In order to improve the performance and scalability of the restore operation, the restore algorithm was rewritten in the 6.12 release.
 As of the 6.12 release, the new restore algorithm is enabled by default for all PackageReference projects.
-While the new restore algorithm is is functionally equivalent to the previous one, as with any software, bugs are possible.
+While the new restore algorithm is functionally equivalent to the previous one, as with any software, bugs are possible.
 To revert to the previous implementation, set the MSBuild property `RestoreUseLegacyDependencyResolver` to `true`.
 
 Should you face restore failures in 6.12, .NET 9 or 17.12, that weren't reproducing in earlier versions, please [file an issue on GitHub](https://github.com/NuGet/Home/issues/).

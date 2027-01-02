@@ -29,7 +29,7 @@ The entry point for the API is a JSON document in a well known location. This do
 This JSON document contains a list of *resources* which provide different functionality and fulfill different
 use cases.
 
-Clients that support the API should accept one or more of these service index URL as the means of connecting to the
+Clients that support the API should accept one or more of these service index URLs as the means of connecting to the
 respective package sources.
 
 For more information about the service index, see [its API reference](service-index.md).
@@ -71,7 +71,7 @@ Resource name                                                        | Required 
 [SymbolPackagePublish](symbol-package-publish-resource.md)           | no       | Push symbol packages.
 [VulnerabilityInfo](vulnerability-info.md)                           | no       | Packages with known vulnerabilities.
 
-In general, all non-binary data returned by a API resource are serialized using JSON. The response schema
+In general, all non-binary data returned by an API resource are serialized using JSON. The response schema
 returned by each resource in the service index is defined individually for that resource. For more information about
 each resource, see the topics listed above.
 
@@ -137,7 +137,7 @@ Code | Description
 500  | The service has encountered an unexpected error.
 503  | The service is temporarily unavailable.
 
-Any `GET` request made to a API endpoint may return an HTTP redirect (301 or 302). Clients should gracefully handle
+Any `GET` request made to an API endpoint may return an HTTP redirect (301 or 302). Clients should gracefully handle
 such redirects by observing the `Location` header and issuing a subsequent `GET`. Documentation concerning specific
 endpoints will not explicitly call out where redirects may be used.
 
